@@ -10,7 +10,7 @@ Fill out our amazing form: [https://aiga-austin-slack.herokuapp.com](https://aig
 3. Get the mobile app - that way you can send messages on the fly and while you're at events or don't have access to your computer.  
 
 ### Notifications  
-But if you're one of those millennials that likes being bothered 9,254,335 times a day, feel free to leave them on. If you hate being bothered, turn them all off. A happy medium is to leave on notifications only for direct messages/highlighted words (like `@channel`).
+Slack can tend to get a little noisy.  Be sure to edit your `notification` and `do not disturb` preferences if push notifications aren't your thing. If you hate being bothered, turn them all off. A happy medium is to leave on notifications only for direct messages/highlighted words (like `@channel`).
 
 **@channel**  
 Easy on the `@channel`! It notifies EVERYBODY on whatever channel you post on.  If you have all your notifications turned on, it tends to get a bit noisy.  However, there are emergency situations when you want to do so (ex. meeting time/place has changed last minute).  Just be courteous and set a good example :)!!
