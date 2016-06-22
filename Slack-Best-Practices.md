@@ -1,3 +1,4 @@
+### Sign In!
 aigaaustin.slack.com
 
 ### How to Sign Up  
@@ -11,14 +12,14 @@ Fill out our amazing form: [https://aiga-austin-slack.herokuapp.com](https://aig
 ### Notifications  
 But if you're one of those millennials that likes being bothered 9,254,335 times a day, feel free to leave them on. If you hate being bothered, turn them all off. A happy medium is to leave on notifications only for direct messages/highlighted words (like `@channel`).
 
-**@channel**
+**@channel**  
 Easy on the `@channel`! It notifies EVERYBODY on whatever channel you post on.  If you have all your notifications turned on, it tends to get a bit noisy.  However, there are emergency situations when you want to do so (ex. meeting time/place has changed last minute).  Just be courteous and set a good example :)!!
 
-**@here**
+**@here**  
 Like `@channel` but only notifies people that are online and active, so less annoying.
 
-**@username**
+**@username**  
 To send a notification to a specific person inside a channel, type `@username`. For example, to alert me, you’d type `@owen`.
 
-**/giphy**
+**/giphy**  
 Enter a word(s) here! Random giphy generation!
