@@ -14,4 +14,12 @@ Board members will be happy to help participants contact the necessary parties o
 
 We expect members to follow these rules and at event-related social gatherings.
 
+----
+
+We understand that board members are volunteer based and that all work is done on a extra curricular level.  When posting assignments to Slack, all members are asked to take note that unless there is an "immediate action needed" ask, work will be accomplished when the team has the time to attend to it.
+
+We also ask board members to be conscious of tone level.  Context is hard to grab in a messaging app, so some sarcasm and/or jokes might be taken in a different light other than intended.  Please be aware and take note of this.
+
+----
+
 This code of conduct was adapted from the Conference Code of Conduct and using additional materials and guidelines from the Geek Feminism Wiki. 
